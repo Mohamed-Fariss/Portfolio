@@ -7,11 +7,12 @@
   --white: #FFFFFF;
   --black: #0B1220;      /* titres et texte */
   --grey: #46536B;       /* texte secondaire */
-  --gutter: max(1.25rem, calc((100vw - 74rem) / 2));
+  --gutter: max(1.25rem, 4vw); /* marge à gauche et à droite */
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 4rem; -webkit-text-size-adjust: 100%; }
+/* Au-delà de 1280 px, tout le site grandit avec l'écran. */
+html { font-size: max(100%, calc(.6rem + .5vw)); scroll-behavior: smooth; scroll-padding-top: 4rem; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--white); color: var(--black); font: 400 1.0625rem/1.6 Archivo, "Segoe UI", Arial, sans-serif; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, h4, p, ul, ol, dl, dd { margin: 0; }
@@ -65,7 +66,7 @@ section { padding-block: clamp(4rem, 9vw, 7.5rem); }
 .social { display: flex; gap: 1.75rem; margin-top: 1rem; }
 .social a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: var(--grey); text-underline-offset: .25em; text-decoration-color: var(--line); }
 .social a:hover { color: var(--blue); text-decoration-color: currentColor; }
-.showcase { overflow: clip; display: flex; justify-content: center; align-items: center; gap: clamp(1rem, 2.5vw, 2.25rem); padding: 1.5rem clamp(1rem, 3vw, 3rem); height: clamp(34rem, 48vw, 40rem); border-radius: 20px 0 0 20px; background: var(--blue); }
+.showcase { overflow: clip; display: flex; justify-content: center; align-items: center; gap: clamp(1rem, 2.5vw, 2.25rem); padding: 1.5rem clamp(1rem, 3vw, 3rem); height: 38rem; border-radius: 20px 0 0 20px; background: var(--blue); }
 .showcase img { width: min(15rem, 44%); border: 6px solid var(--black); border-radius: 28px; box-shadow: 0 24px 50px rgb(11 18 32 / .4); translate: 0 -1.75rem; }
 .showcase img + img { translate: 0 1.75rem; }
 .facts { border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 1.5rem 2rem; padding-block: 2rem; border-bottom: 1px solid var(--line); }
