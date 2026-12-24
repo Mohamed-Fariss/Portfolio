@@ -10,7 +10,7 @@ Site statique en HTML, CSS et un petit script, sans framework ni étape de build
 | `en/index.html` | Page en anglais |
 | `styles.css` | Mise en page et couleurs |
 | `script.js` | Section active dans le menu |
-| `assets/` | Photo, captures des projets et icônes |
+| `assets/` | Photo, captures des projets, certificats et icônes |
 
 Tout changement de contenu se fait dans les deux pages.
 
