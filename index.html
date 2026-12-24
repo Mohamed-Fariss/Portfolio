@@ -39,17 +39,29 @@
 
   <main id="main" tabindex="-1">
     <section class="hero" id="top">
-      <div class="wrap">
-      <div>
-        <h1>Mohamed Fariss</h1>
-        <p class="role">Futur ingénieur en informatique et intelligence artificielle</p>
-        <p class="intro">Je conçois des applications web utiles, du premier écran à la mise en ligne. Je m’intéresse aussi à la data science et à l’IA.</p>
+      <div class="pitch">
+        <div class="identity">
+          <img src="assets/mohamed-fariss.webp" width="640" height="640" alt="Portrait de Mohamed Fariss" fetchpriority="high">
+          <div>
+            <h1>Mohamed Fariss</h1>
+            <p>Élève ingénieur en informatique et IA, ENSA Agadir</p>
+          </div>
+        </div>
+        <p class="statement">Je crée des applications web utiles, de l’idée à la mise en ligne.</p>
+        <p class="intro">J’ai créé <a href="#masari">Masari</a>, qui aide les lycéens marocains à choisir leurs études, et <a href="#notes-and-draw">Notes &amp; Draw</a>, un carnet numérique. Je me forme aussi au machine learning.</p>
         <p class="links">
           <a class="button" href="#projects">Voir mes projets</a>
           <a class="button ghost" href="#contact">Me contacter</a>
         </p>
+        <ul class="social">
+          <li><a href="https://www.linkedin.com/in/mohamed-fariss-682514345" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (nouvel onglet)</span></a></li>
+          <li><a href="https://github.com/Mohamed-Fariss" target="_blank" rel="noopener">GitHub<span class="sr-only"> (nouvel onglet)</span></a></li>
+          <li><a href="https://www.kaggle.com/mohamedfariss" target="_blank" rel="noopener">Kaggle<span class="sr-only"> (nouvel onglet)</span></a></li>
+        </ul>
       </div>
-      <img class="portrait" src="assets/mohamed-fariss.webp" width="640" height="640" alt="Portrait de Mohamed Fariss" fetchpriority="high">
+      <div class="showcase" aria-hidden="true">
+        <img src="assets/masari-phone.webp" width="585" height="1200" alt="">
+        <img src="assets/notes-and-draw-phone.webp" width="585" height="1200" alt="">
       </div>
     </section>
     <dl class="facts wrap"><div><dt>École</dt><dd>ENSA Agadir</dd></div><div><dt>Niveau</dt><dd>1<sup>re</sup> année, cycle ingénieur</dd></div><div><dt>Spécialité</dt><dd>Génie informatique et IA</dd></div><div><dt>Disponible pour</dt><dd>Stages, projets, collaborations</dd></div></dl>
@@ -57,10 +69,10 @@
     <section id="projects">
       <div class="wrap">
         <h2>Projets</h2>
-        <article class="project">
+        <article class="project" id="notes-and-draw">
           <div class="visual">
             <img class="desktop" src="assets/notes-and-draw.webp" width="1280" height="800" alt="Notes &amp; Draw en mode écriture manuscrite, avec un schéma de réseau de neurones" loading="lazy">
-            <img class="phone" src="assets/notes-and-draw-phone.webp" width="440" height="903" alt="" loading="lazy">
+            <img class="phone" src="assets/notes-and-draw-phone.webp" width="585" height="1200" alt="" loading="lazy">
           </div>
           <div class="details">
             <h3>Notes &amp; Draw</h3>
@@ -76,10 +88,10 @@
             </p>
           </div>
         </article>
-        <article class="project flip">
+        <article class="project flip" id="masari">
           <div class="visual">
             <img class="desktop" src="assets/masari.webp" width="1280" height="784" alt="Page d’accueil de Masari en arabe, avec le simulateur d’admission" loading="lazy">
-            <img class="phone" src="assets/masari-phone.webp" width="440" height="903" alt="" loading="lazy">
+            <img class="phone" src="assets/masari-phone.webp" width="585" height="1200" alt="" loading="lazy">
           </div>
           <div class="details">
             <h3>Masari</h3>
