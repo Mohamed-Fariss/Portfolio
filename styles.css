@@ -1,0 +1,105 @@
+/* Couleurs du portfolio : à réutiliser sur les autres comptes. */
+:root {
+  --blue: #1D4ED8;       /* bleu principal */
+  --blue-dark: #1E3A8A;  /* bleu foncé (survol) */
+  --blue-light: #EFF5FF; /* fond bleu très clair */
+  --line: #CBDAF5;       /* lignes et bordures */
+  --white: #FFFFFF;
+  --black: #0B1220;      /* titres et texte */
+  --grey: #46536B;       /* texte secondaire */
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--white); color: var(--black); font: 400 1.0625rem/1.6 Archivo, "Segoe UI", Arial, sans-serif; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { line-height: 1.15; text-wrap: balance; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); letter-spacing: -.02em; margin-bottom: 2.5rem; }
+h3 { font-size: 1.125rem; font-weight: 600; }
+a { color: var(--blue); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 2px; }
+main:focus { outline: none; }
+
+.wrap { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.band { background: var(--blue-light); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 2; padding: .75rem 1rem; background: var(--blue); color: var(--white); }
+.skip:focus { top: .5rem; }
+
+/* En-tête */
+.site-header { position: sticky; top: 0; z-index: 1; background: var(--white); border-bottom: 1px solid var(--line); }
+.site-header .wrap { display: flex; align-items: center; gap: 0 1.75rem; }
+.site-header a { display: inline-flex; align-items: center; min-height: 44px; color: var(--black); text-decoration: none; }
+.site-header a:hover { color: var(--blue); }
+.site-header .name { font-weight: 700; margin-right: auto; min-height: 4rem; }
+.site-header nav { display: flex; gap: 1.75rem; }
+.site-header .lang { color: var(--blue); font-weight: 600; }
+
+/* Accueil */
+.hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.hero h1 { font-size: clamp(2.75rem, 7.5vw, 5.25rem); font-weight: 700; letter-spacing: -.035em; line-height: 1; color: var(--blue); }
+.role { margin-top: 1.5rem; font-size: clamp(1.25rem, 2.4vw, 1.6rem); font-weight: 600; line-height: 1.3; text-wrap: balance; }
+.intro { margin-top: 1rem; max-width: 34rem; color: var(--grey); }
+.hero img { width: 100%; border-radius: 6px; border-bottom: 10px solid var(--blue); }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 2rem; }
+.button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.4rem; border-radius: 6px; background: var(--blue); color: var(--white); font-weight: 600; text-decoration: none; transition: background-color .2s; }
+.button:hover { background: var(--blue-dark); }
+.text-link { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; text-underline-offset: .25em; }
+.text-link:hover { color: var(--blue-dark); text-decoration-thickness: 2px; }
+
+/* Projets */
+.project { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.project + .project { margin-top: clamp(3rem, 6vw, 5rem); }
+.project img { border: 1px solid var(--line); border-radius: 6px; }
+.project h3 { font-size: 1.6rem; font-weight: 700; margin-bottom: .75rem; }
+.project ul { margin-top: 1rem; padding-left: 1.15rem; list-style: disc; color: var(--grey); }
+.project li::marker { color: var(--blue); }
+.project .tech { margin-top: 1rem; font-size: .9375rem; font-weight: 500; color: var(--blue-dark); }
+.project .links { margin-top: 1.25rem; }
+.project.small { padding-top: 2rem; border-top: 1px solid var(--line); align-items: baseline; }
+.project.small h3 { font-size: 1.25rem; margin: 0; }
+.project.small p { color: var(--grey); }
+
+/* Parcours */
+.split { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem 3rem; padding-block: 2rem; border-top: 1px solid var(--line); }
+.label { color: var(--blue); }
+.rows { display: grid; gap: 1.5rem; }
+.rows li { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1.5rem; }
+.rows p, .date { color: var(--grey); }
+.rows p { margin-top: .25rem; max-width: 38rem; }
+.date { line-height: 1.3; }
+sup { line-height: 0; font-size: .7em; }
+
+/* Compétences */
+.skills > div { display: grid; grid-template-columns: 11rem 1fr; gap: .25rem 3rem; padding-block: 1.1rem; border-top: 1px solid var(--line); }
+.skills dt { font-weight: 600; color: var(--blue); }
+
+/* Contact */
+.contact { background: var(--blue); color: var(--white); padding-block: clamp(3.5rem, 8vw, 6rem); }
+.contact h2 { margin-bottom: 1rem; }
+.contact a { color: var(--white); text-underline-offset: .25em; }
+.contact a:hover { text-decoration-thickness: 2px; }
+.contact :focus-visible { outline-color: var(--white); }
+.contact .mail { display: inline-block; margin-block: 1.25rem; padding-block: .75rem; font-size: clamp(1.25rem, 3.6vw, 2.25rem); font-weight: 600; line-height: 1.25; letter-spacing: -.01em; }
+.contact ul { display: flex; flex-wrap: wrap; gap: 0 2rem; }
+.contact li, .contact li a { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (max-width: 48rem) {
+  .site-header .wrap { flex-wrap: wrap; }
+  .site-header .name { min-height: 3rem; }
+  .site-header nav { order: 3; width: 100%; justify-content: space-between; gap: .5rem; font-size: .975rem; }
+  html { scroll-padding-top: 7rem; }
+  .hero, .project, .split, .skills > div { grid-template-columns: 1fr; }
+  .hero img { max-width: 22rem; }
+  .project.small { gap: .5rem; }
+}
+@media (max-width: 34rem) {
+  .rows li { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
