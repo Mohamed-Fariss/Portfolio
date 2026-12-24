@@ -2,13 +2,14 @@
 
 **Site :** <https://fariss-mohamed.vercel.app>
 
-Site statique en HTML et CSS, sans framework ni étape de build.
+Site statique en HTML, CSS et un petit script, sans framework ni étape de build.
 
 | Fichier | Contenu |
 | --- | --- |
 | `index.html` | Page en français |
 | `en/index.html` | Page en anglais |
 | `styles.css` | Mise en page et couleurs |
+| `script.js` | Section active dans le menu |
 | `assets/` | Photo, captures des projets et icônes |
 
 Tout changement de contenu se fait dans les deux pages.
